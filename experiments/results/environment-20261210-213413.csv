@@ -1,0 +1,2 @@
+timestamp,kernel,distro,cpu_count,python,euid,strace_available,perf_available,perf_event_paranoid,unprivileged_bpf_disabled
+2026-12-10T18:34:13.985589+00:00,7.0.0-44-generic,Ubuntu 24.04.5 LTS,12,3.12.3,1000,True,True,4,2

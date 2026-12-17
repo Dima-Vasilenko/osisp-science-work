@@ -1,0 +1,11 @@
+workload,method,status,mean_sec,median_sec,std_sec,overhead_median_percent_vs_baseline,samples,reason
+cpu,baseline,ok,0.858312,0.951050,0.189778,0.00,5,
+cpu,proc-poll,ok,0.909875,0.954035,0.120740,0.31,5,
+cpu,strace,ok,0.861823,0.990688,0.195528,4.17,5,
+cpu,perf,unavailable,,,,,0,No supported events found.
+cpu,ebpf,unavailable,,,,,0,requires root/CAP_BPF; unprivileged_bpf_disabled blocks loading
+syscall,baseline,ok,0.419734,0.419934,0.000549,0.00,5,
+syscall,proc-poll,ok,0.779842,0.810081,0.074384,92.91,5,
+syscall,strace,ok,11.387959,11.549655,0.494560,2650.35,5,
+syscall,perf,unavailable,,,,,0,No supported events found.
+syscall,ebpf,unavailable,,,,,0,requires root/CAP_BPF; unprivileged_bpf_disabled blocks loading

@@ -1,0 +1,27 @@
+{
+  "listenAddr": "127.0.0.1:8080",
+  "procRoot": "/proc",
+  "sysRoot": "/sys",
+  "dbPath": "data/monitor.db",
+  "staticDir": "frontend/dist",
+  "sampleIntervalMs": 1000,
+  "persistenceIntervalSec": 5,
+  "historyRetentionHours": 24,
+  "historyPointLimit": 720,
+  "ebpfObject": "ebpf/proc_events.bpf.o",
+  "ebpfEnabled": true,
+  "cgroupRoot": "/sys/fs/cgroup",
+  "cgroupTestPrefix": "lrm-test-",
+  "analytics": {
+    "cpuThresholdPercent": 85,
+    "cpuSustainSamples": 3,
+    "memoryThresholdPercent": 90,
+    "processCpuThresholdPercent": 60,
+    "memoryGrowthMbPerMin": 50,
+    "memoryGrowthSamples": 5,
+    "diskReadMbPerSec": 200,
+    "diskWriteMbPerSec": 200,
+    "networkMbPerSec": 100,
+    "cooldownSeconds": 60
+  }
+}

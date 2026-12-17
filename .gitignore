@@ -1,0 +1,27 @@
+# build outputs
+/bin/
+frontend/node_modules/
+frontend/dist/
+ebpf/*.bpf.o
+
+# local libbpf sysroot fetched by scripts/bootstrap-libbpf.sh
+/third_party/sysroot/
+/third_party/.download/
+
+# runtime data
+/data/
+*.db
+*.db-wal
+*.db-shm
+
+# experiment temp files
+experiments/results/_*
+
+# python
+__pycache__/
+*.pyc
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
